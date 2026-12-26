@@ -2,7 +2,7 @@
 
 A RESTful Task Management API built using **Node.js, Express.js, and MongoDB**. This project helps users create, view, update, delete, search, and manage tasks efficiently.
 
-## 🚀 Technologies Used
+## Technologies Used
 
 - Node.js
 - Express.js
@@ -11,7 +11,7 @@ A RESTful Task Management API built using **Node.js, Express.js, and MongoDB**. 
 - Postman
 - JavaScript
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Task-Management-System/
@@ -51,7 +51,7 @@ Task-Management-System/
 - View task statistics
 - MongoDB database integration
 
-## 📋 Task Fields
+##  Task Fields
 
 | Field | Description |
 |---|---|
@@ -62,7 +62,7 @@ Task-Management-System/
 | dueDate | Task due date |
 | timestamps | Created and updated dates |
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 **1. Clone the repository**
 
@@ -105,7 +105,7 @@ Server runs at:
 http://localhost:5000
 ```
 
-## 🔗 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
