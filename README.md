@@ -1,116 +1,141 @@
-# Task Management System API
 
-A RESTful Task Management API built using **Node.js, Express.js, and MongoDB**. This project helps users create, view, update, delete, search, and manage tasks efficiently.
+# Task Management System
 
-## Technologies Used
+A Task Management System built using Node.js, Express.js, MongoDB, and React. This project helps users create, view, update, delete, search, and manage tasks efficiently.
 
+## 🚀 Technologies Used
+
+- React.js
 - Node.js
 - Express.js
 - MongoDB Atlas
 - Mongoose
-- Postman
 - JavaScript
+- HTML
+- CSS
 
-##  Project Structure
+## ✨ Features
 
-```text
-Task-Management-System/
-│
-├── config/
-│   └── db.js
-│
-├── controllers/
-│   └── taskController.js
-│
-├── middleware/
-│   └── errorMiddleware.js
-│
-├── models/
-│   └── taskModel.js
-│
-├── routes/
-│   └── taskRoutes.js
-│
-├── .gitignore
-├── package.json
-├── package-lock.json
-└── server.js
-```
-
-##  Features
-
-- Create a new task
-- Retrieve all tasks
-- Retrieve a task by ID
+- Create new tasks
+- View all tasks
 - Update task details
-- Delete a task
-- Filter tasks by status
-- Filter tasks by priority
-- Search tasks by title
-- Sort tasks
-- View task statistics
+- Delete tasks
+- Manage task status
+- Set task priorities
+- Search and filter tasks
+- Track task progress
+- REST API integration
 - MongoDB database integration
 
-##  Task Fields
+## 📁 Project Structure
+
+```text
+Task-management-system/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── package.json
+│   └── server.js
+│
+├── .gitignore
+├── README.md
+└── package.json
+```
+
+## 📋 Task Fields
 
 | Field | Description |
 |---|---|
-| title | Task title (required) |
+| title | Task title |
 | description | Task description |
 | status | Pending, In Progress, Completed |
 | priority | Low, Medium, High |
 | dueDate | Task due date |
-| timestamps | Created and updated dates |
 
-##  Installation and Setup
+## ⚙️ Installation and Setup
 
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/kakumurimounika3-sketch/Task-Management-System.git
-```
-
-**2. Navigate to the project folder**
+### 1. Clone the repository
 
 ```bash
-cd Task-Management-System
+git clone https://github.com/ksrinidhi272-sys/Task-management-system.git
 ```
 
-**3. Install dependencies**
+### 2. Navigate to the project folder
+
+```bash
+cd Task-management-system
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-**4. Configure environment variables**
+### 4. Configure environment variables
 
-Create a `.env` file in the root folder:
+Create a `.env` file in the server folder and add:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Replace the MongoDB connection string with your own Atlas connection string.
+Replace the MongoDB connection string with your own connection string.
 
-**5. Start the server**
+### 5. Start the backend server
 
 ```bash
+cd server
+npm install
 npm run dev
 ```
 
-Server runs at:
+### 6. Start the frontend
 
-```text
-http://localhost:5000
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
 ```
 
-##  API Endpoints
+## 🔗 API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/` | Check API status |
-| POST | `/api/tasks` | Create task |
+| POST | `/api/tasks` | Create a task |
 | GET | `/api/tasks` | Get all tasks |
 | GET | `/api/tasks/:id` | Get task by ID |
-| PATCH | `/api/tasks
+| PATCH | `/api/tasks/:id` | Update a task |
+| DELETE | `/api/tasks/:id` | Delete a task |
+
+## 🧪 Testing
+
+API endpoints can be tested using Postman or the REST Client extension in VS Code.
+
+## 🔐 Environment Variables
+
+Keep your `.env` file private. Never upload database passwords or secret keys to GitHub.
+
+## 👩‍💻 Author
+
+**Srinidhi**
+
+GitHub: https://github.com/ksrinidhi272-sys
+
+## 📄 License
+
+This project is created for learning and educational purposes.
