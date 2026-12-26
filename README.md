@@ -37,7 +37,7 @@ Task-Management-System/
 └── server.js
 ```
 
-## ✨ Features
+##  Features
 
 - Create a new task
 - Retrieve all tasks
