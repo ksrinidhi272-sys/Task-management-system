@@ -3,7 +3,7 @@
 
 A Task Management System built using Node.js, Express.js, MongoDB, and React. This project helps users create, view, update, delete, search, and manage tasks efficiently.
 
-## 🚀 Technologies Used
+## Technologies Used
 
 - React.js
 - Node.js
@@ -14,7 +14,7 @@ A Task Management System built using Node.js, Express.js, MongoDB, and React. Th
 - HTML
 - CSS
 
-## ✨ Features
+##  Features
 
 - Create new tasks
 - View all tasks
@@ -27,7 +27,7 @@ A Task Management System built using Node.js, Express.js, MongoDB, and React. Th
 - REST API integration
 - MongoDB database integration
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Task-management-system/
@@ -52,7 +52,7 @@ Task-management-system/
 └── package.json
 ```
 
-## 📋 Task Fields
+##  Task Fields
 
 | Field | Description |
 |---|---|
@@ -62,7 +62,7 @@ Task-management-system/
 | priority | Low, Medium, High |
 | dueDate | Task due date |
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -111,7 +111,7 @@ npm install
 npm run dev
 ```
 
-## 🔗 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -122,20 +122,20 @@ npm run dev
 | PATCH | `/api/tasks/:id` | Update a task |
 | DELETE | `/api/tasks/:id` | Delete a task |
 
-## 🧪 Testing
+##  Testing
 
 API endpoints can be tested using Postman or the REST Client extension in VS Code.
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 Keep your `.env` file private. Never upload database passwords or secret keys to GitHub.
 
-## 👩‍💻 Author
+## 👩 Author
 
 **Srinidhi**
 
 GitHub: https://github.com/ksrinidhi272-sys
 
-## 📄 License
+##  License
 
 This project is created for learning and educational purposes.
