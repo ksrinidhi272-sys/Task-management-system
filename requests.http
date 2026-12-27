@@ -1,0 +1,39 @@
+@url = http://localhost:5000
+
+### 1. Check API
+GET {{url}}/
+
+### 2. Create task
+# @name create
+POST {{url}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Finish milestone",
+  "description": "Submit project",
+  "priority": "High",
+  "dueDate": "2026-12-31"
+}
+
+### 3. All tasks
+GET {{url}}/api/tasks
+
+### 4. One task
+GET {{url}}/api/tasks/{{create.response.body.task._id}}
+
+### 5. Update task
+PATCH {{url}}/api/tasks/{{create.response.body.task._id}}
+Content-Type: application/json
+
+{
+  "status": "Completed"
+}
+
+### 6. Filter, search, sort
+GET {{url}}/api/tasks?status=Completed&priority=High&search=milestone&sort=dueDate
+
+### 7. Statistics
+GET {{url}}/api/tasks/stats
+
+### 8. Delete task
+DELETE {{url}}/api/tasks/{{create.response.body.task._id}}

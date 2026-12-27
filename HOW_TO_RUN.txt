@@ -1,0 +1,12 @@
+NEEDED: VS Code, Node.js (current LTS), a MongoDB Atlas connection string,
+and the VS Code extension "REST Client".
+
+1. Extract the zip and open the folder that contains server.js in VS Code.
+2. In .env, replace your_mongodb_connection_string with your own string.
+3. Terminal > New Terminal, then run:
+     npm install
+     npm run dev
+4. Wait for "MongoDB Connected Successfully".
+5. Open requests.http and click "Send Request" above each request, in order.
+
+Do not share or submit .env once it contains your password.

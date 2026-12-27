@@ -10,11 +10,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: [
-    "https://task-management-system-1-38od.onrender.com"
-  ],
-  methods: ["GET", "POST", "PUT", "DELETE"],
-  credentials: true
+  origin: "https://task-management-system-1-38od.onrender.com"
 }));
 
 app.use(express.json());
